@@ -105,6 +105,8 @@ Na primeira execução, a aplicação cria as tabelas em `backend/instance/dados
 - [Versão atual do jogo 3D](docs/guia-versao-atual.md).
 - [Protótipo 2D histórico](docs/guia-apresentacao-prototipo.md).
 - [Arquitetura e responsabilidades](docs/arquitetura.md).
+- [Documentação técnica completa](docs/documentacao-tecnica.md).
+- [Testes automatizados e evidências](docs/testes-e-qualidade.md).
 
 ## Labirinto 3D
 
